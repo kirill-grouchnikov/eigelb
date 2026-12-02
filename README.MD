@@ -11,7 +11,7 @@ the terms of the Apache license.
 * Other demos (Grappa, Sparky) have their `main()` entrypoints under `desktopApp/src/main/kotlin`
 
 ### Web Distribution
-* Build web distribution: `./gradlew :wasmJsBrowserDistribution`  
+* Build web distribution: `./gradlew wasmJsBrowserDistribution`  
 * Run the browser application locally: `./gradlew :webApp:wasmJsBrowserDevelopmentRun`
 * Deploy the `webApp/build/dist/wasmJs/productionExecutable` directory to a web server
 
